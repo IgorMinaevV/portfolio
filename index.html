@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Игорь Минаев — Fullstack-разработчик</title>
+  <meta name="description" content="Портфолио Игоря Минаева. Сервисы на Go и Python, кабинеты покупателей, аналитические интерфейсы и Telegram-боты.">
+  <meta name="theme-color" content="#f8f7f3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff562b'/%3E%3Cpath fill='white' d='M7 7h5v18H7zm8 0h4l3 6 3-6h3v18h-4V15l-2 5-3-5v10h-4z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="art.js"></script>
+</head>
+<body>
+<header>
+  <a class="mark" href="#top" aria-label="Игорь Минаев, в начало"><span>ИМ</span>Игорь Минаев</a>
+  <nav><a href="#projects">Проекты</a><a href="#about">Обо мне</a><a href="#contacts">Контакты</a></nav>
+  <a class="github" href="https://github.com/IgorMinaevV">GitHub ↗</a>
+</header>
+<main>
+  <section class="intro" id="top">
+    <div>
+      <div class="label"><i></i> Открыт к предложениям</div>
+      <h1>Игорь Минаев<span>.</span></h1>
+      <h2>Fullstack-разработчик</h2>
+      <p>Пишу сервисы на Go и Python, собираю веб-интерфейсы и автоматизирую рабочие процессы через Telegram.</p>
+      <div class="actions"><a class="button" href="#projects">Смотреть проекты ↓</a><a href="https://t.me/Igorpiwww">Написать в Telegram ↗</a></div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <canvas width="1000" height="840"></canvas>
+      <span class="cross">+</span><span class="cross">+</span><span class="cross">+</span><span class="cross">+</span>
+    </div>
+  </section>
+  <section id="projects">
+    <div class="heading"><h2>Избранные проекты</h2><span class="label">01 — 03</span></div>
+    <article>
+      <div class="visual hunt" aria-hidden="true">
+        <div class="window">
+          <div class="bar"><b><em>⌖</em> Freelance Hunter</b><span>Go / Backend</span></div>
+          <div class="metrics">Качество подбора · F1</div>
+          <div class="big">82,40% <small>+7,67 п. п.</small></div>
+          <div class="meter"><div style="width:74.73%"></div></div>
+          <div class="legend"><span>До настройки</span><b>74,73%</b></div>
+          <div class="meter after"><div style="width:82.4%"></div></div>
+          <div class="legend"><span>После настройки</span><b>82,40%</b></div>
+        </div>
+      </div>
+      <div class="copy">
+        <div class="label">01 / Командный проект</div>
+        <h3>Freelance Hunter</h3>
+        <p>Сервис поиска заказов для фрилансеров. Отвечал за сбор объявлений и анализ требований: от обработки RSS до персональной фильтрации по технологиям.</p>
+        <ul><li>Go</li><li>RSS</li><li>PostgreSQL</li><li>Go testing</li></ul>
+        <details><summary>Мой вклад и результаты</summary>
+          <p>В модуле Collector реализовал сбор из RSS, очистку текста и обработку бюджетов. В Analyzer добавил распознавание разных названий одной технологии и проверку контекста: если заказчик пишет «бэкенд уже готов», это не требование разработать его заново.</p>
+          <p>На 600 синтетических парах «заказ — профиль» после настройки фильтра число пропусков снизилось с 71 до 45, лишних показов — с 46 до 40. F1, мера баланса точности и полноты, выросла с 74,73% до 82,40%.</p>
+          <p>Работал в ветках feature/collector-normalization-budget, feature/analyzer-integration и fix/analyzer-a2. Репозиторий команды закрыт. На иллюстрации — результаты тестов.</p>
+        </details>
+      </div>
+    </article>
+    <article>
+      <div class="visual supply" aria-hidden="true">
+        <div class="window">
+          <div class="bar"><b>◆ СнабКонтур</b><span>Кабинет покупателя</span></div>
+          <h4>Заявка №853933</h4>
+          <div class="mint"><b>Подобрано 9 из 10</b><div class="meter"><div style="width:90%"></div></div></div>
+          <div class="bar"><b>131 786 ₽</b><span>↓ Скачать счёт</span></div>
+        </div>
+      </div>
+      <div class="copy">
+        <div class="label">02 / B2B · прототип</div>
+        <h3>СнабКонтур</h3>
+        <p>Кабинет покупателя для торговой компании. Клиент сверяет запрос с предложением поставщика, видит сроки отгрузки и скачивает счёт на подобранные товары.</p>
+        <ul><li>JavaScript</li><li>HTML / CSS</li><li>JSON</li><li>GitHub Pages</li></ul>
+        <div class="actions"><a class="button" href="https://igorminaevv.github.io/buyer-portal/">Открыть демо ↗</a><a href="https://github.com/IgorMinaevV/buyer-portal">Код на GitHub ↗</a></div>
+        <details><summary>Как устроен сценарий</summary><p>Разделил статус заявки и оплату. В демо можно согласовать девять позиций, пока поставщик уточняет десятую. Итог проверяется в копейках, неизвестная цена не превращается в ноль. На телефоне каждая строка превращается в карточку. Данные учебные, подтверждение действует до обновления страницы.</p></details>
+      </div>
+    </article>
+    <article>
+      <div class="visual nova" aria-hidden="true">
+        <div class="window">
+          <div class="bar"><b>◩ NovaSkill</b><span>Июнь — август</span></div>
+          <h4>Динамика потока</h4>
+          <div class="chart"><div style="height:52%"><b>92</b></div><div style="height:72%"><b>127</b></div><div style="height:100%"><b>176</b></div></div>
+          <div class="months"><span>Июнь</span><span>Июль</span><span>Август</span></div>
+        </div>
+      </div>
+      <div class="copy">
+        <div class="label">03 / EdTech · учебный проект</div>
+        <h3>NovaSkill</h3>
+        <p>Интерактивный отчёт для коммерческого директора. Показывает, как растёт поток заявок, на каком этапе теряются клиенты и сколько менеджеров нужно в смене.</p>
+        <ul><li>JavaScript</li><li>Apps Script</li><li>Telegram Bot API</li></ul>
+        <div class="actions"><a class="button" href="https://script.google.com/macros/s/AKfycby-K1d9JD4KPdF84uIxchGLOyYI6pF4G0zh8uUvAp-QzrivJXcYqnR5ndIb8jPFUNAl/exec">Открыть отчёт ↗</a></div>
+        <details><summary>Расчёты и Telegram-бот</summary><p>При 48 часах работы в день и 7 полезных часах на сотрудника нужно 7 человек в смене. Для работы без выходных при графике 5/2 потребуется 10 сотрудников, с условным резервом 20% — 12. Слайдер позволяет проверить и другие сценарии.</p><p>Вторую часть проекта автоматизировал через Telegram и Google Apps Script: бот проверяет формат тестового адреса электронной почты и записывает его в таблицу. Повторная обработка одного события не создаёт вторую строку.</p></details>
+      </div>
+    </article>
+  </section>
+  <section class="labs">
+    <div class="heading"><h2>Другие работы</h2><span class="label">04 — 06</span></div>
+    <div class="trio">
+      <div><div class="label">04 / Django · DRF</div><h3>Недвижимость</h3><p>В учебном форке вынес этаж квартиры в отдельную модель, связал её с квартирой через ForeignKey и обновил миграции.</p><a href="https://github.com/IgorMinaevV/real-estate/compare/main...filter-products">Мои изменения ↗</a></div>
+      <div><div class="label">05 / Bash</div><h3>Мониторинг хостов</h3><p>Небольшой скрипт по очереди проверяет доступность хостов командой ping и выводит результат для каждого адреса.</p><a href="https://github.com/IgorMinaevV/bash-monitoring/blob/main/monitor.sh">Смотреть код ↗</a></div>
+      <div><div class="label">06 / Python · Django</div><h3>Каталог публикаций</h3><p>Учебный прототип: модели публикаций и категорий, статус публикации, даты создания и обновления. Начал работу над API списка материалов.</p><small>В разработке · закрытый код</small></div>
+    </div>
+  </section>
+  <section id="about">
+    <h2>Обо мне</h2>
+    <div><p>Мне интересны задачи на стыке разработки и продукта. Начинаю с того, какое решение должен принять человек: выбрать заказ, согласовать поставку или спланировать смену.</p>
+      <p>В командных проектах работаю с Git, готовлю изменения к ревью и проверяю их на тестовых данных. Использую ChatGPT, Codex и OpenCode для анализа требований, разработки и поиска пограничных случаев.</p>
+    </div>
+  </section>
+  <section id="contacts">
+    <div class="label">Контакты</div>
+    <h2>Обсудим проект<span>?</span></h2>
+    <div class="actions"><a class="button" href="https://t.me/Igorpiwww">Telegram · @Igorpiwww ↗</a><a href="https://github.com/IgorMinaevV">GitHub · IgorMinaevV ↗</a></div>
+  </section>
+</main>
+<footer>© Игорь Минаев <a href="#top">Наверх ↑</a></footer>
+</body>
+</html>
